@@ -1,0 +1,20 @@
+{
+    "params":
+    {
+        "local_server":"True",
+        "local_uri":"mysql://root:TanMayee30@localhost/bharat",
+        "prod_uri":"mysql://root:TanMayee30@localhost/bharat",
+        "fb_url":"https://facebook.com/pramodgosavi",
+        "tw_url":"https://twitter.com/pramodgosavi",
+        "gh_url":"https://github.com/pramodgosavi",
+        "blogname":"Bharat",
+        "tagline":"The Marvelous Country",
+        "gmail-user":"krushnapgosavi@gmail.com",
+        "gmail-password":"TanMayee30",
+        "no_of_post":2,
+        "login":"logo.jpg",
+        "admin_user":"krushnapgosavi",
+        "admin_password":"TanMayee30",
+	"upload_location":"//home//pramod//Desktop//Python_flask//static//img"
+    }
+}

@@ -1,0 +1,58 @@
+{% extends 'layout.html' %}
+{% block body %}
+  <!-- Page Header -->
+  <header class="masthead" style="background-image: url('{{ url_for('static',filename = 'img/admin.jpg') }}')">
+    <div class="overlay"></div>
+    <div class="container">
+      <div class="row">
+        <div class="col-lg-8 col-md-10 mx-auto">
+          <div class="site-heading">
+            <h1>Admin Panel</h1>
+            <span class="subheading">Feel like the Boss</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+<div class="container"> 
+<h1>Control Posts</h1>
+  <table class="table">
+    <thead>
+      <tr>
+        <th>Sno</th>
+        <th>Title</th>
+        <th>Date</th>
+        <th>Edit</th>
+        <th>Delete</th>
+      </tr>
+    </thead>
+      
+    {% for post in posts %}
+    <tbody>
+      <tr>
+        <td>{{post.sno}}</td>
+        <td>{{post.title}}</td>
+        <td>{{post.date}}</td>
+          <td><a href="/edit/{{post.sno}}"><button class="btn btn-primary">Edit</button></a></td>
+          <td><a href="/delete/{{post.sno}}"><button class="btn btn-primary">Delete</button></a></td>
+      </tr>
+    </tbody>
+    {% endfor %}
+  </table>
+    <hr>
+    <h1>Upload The Image</h1>
+    <form action="/uploader" method="post" enctype="multipart/form-data">
+      <input class="btn btn-secondary" type="file" name="file1">
+      <button type="submit" class="btn btn-primary">Submit</button>
+    </form>
+    <hr>
+  <div class="clearfix">
+     <a class="btn btn-danger float-right" href="/logout">Log Out</a>
+     <a class="btn btn-success float-left" href="/edit/0">Add Post</a>
+  </div>
+
+</div>
+ 
+
+  {% endblock %}

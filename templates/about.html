@@ -1,0 +1,29 @@
+{% extends 'layout.html' %}
+{% block body %}
+
+  <!-- Page Header -->
+  <header class="masthead" style="background-image: url('{{ url_for('static',filename = 'img/about1.jpg') }}')">
+    <div class="overlay"></div>
+    <div class="container">
+      <div class="row">
+        <div class="col-lg-8 col-md-10 mx-auto">
+          <div class="page-heading">
+            <h1>About Me</h1>
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- Main Content -->
+  <div class="container">
+    <div class="row">
+      <div class="col-lg-8 col-md-10 mx-auto">
+        <p style="text-align:start">Hello Guys !!</p>
+        <p style="text-align:justify">My name is Krushnagiri. And this is a blog i made lonng time ago.</p>
+        <p style="text-align: justify;">Thank you for visiting my website !!</p>
+      </div>
+    </div>
+  </div>
+
+  {% endblock %}
